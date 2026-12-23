@@ -11,7 +11,7 @@
        !type:String
        pda
   - type: Sprite
-    sprite: Objects/Devices/pda.rsi
+    sprite: _ECHO/Objects/Devices/pda.rsi # ECHO-TWEAK Было: Objects/Devices/pda.rsi -> Стало: _ECHO/Objects/Devices/pda.rsi
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: "pda"
@@ -24,7 +24,7 @@
       shader: "unshaded"
       visible: false
   - type: Icon
-    sprite: Objects/Devices/pda.rsi
+    sprite: _ECHO/Objects/Devices/pda.rsi # ECHO-TWEAK Было: Objects/Devices/pda.rsi -> Стало: _ECHO/Objects/Devices/pda.rsi
     state: pda
   - type: Pda
     paiSlot:
@@ -135,7 +135,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: Objects/Devices/pda.rsi
+    sprite: _ECHO/Objects/Devices/pda.rsi # ECHO-TWEAK Было: Objects/Devices/pda.rsi -> Стало: _ECHO/Objects/Devices/pda.rsi
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: "pda"
@@ -1542,6 +1542,11 @@
         pda-ninja
   - type: Icon
     state: pda-ninja
+    # ECHO-TWEAK-START Добавлены пути до старого кпк нинзди
+    sprite: Objects/Devices/pda.rsi
+  - type: Sprite
+    sprite: Objects/Devices/pda.rsi 
+    # ECHO-TWEAK-END
 
 - type: entity
   parent: [ BaseMajorContraband, SyndiPDA ]
