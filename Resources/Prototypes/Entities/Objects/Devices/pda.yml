@@ -1542,6 +1542,11 @@
         pda-ninja
   - type: Icon
     state: pda-ninja
+    # ECHO-TWEAK-START Добавлены пути до старого кпк нинзди
+    sprite: Objects/Devices/pda.rsi
+  - type: Sprite
+    sprite: Objects/Devices/pda.rsi 
+    # ECHO-TWEAK-END
 
 - type: entity
   parent: [ BaseMajorContraband, SyndiPDA ]
